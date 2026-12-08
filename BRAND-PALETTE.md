@@ -21,9 +21,9 @@ Color reference: user's saved interior collage image. The image is used strictly
 
 ## Contrast pairings
 
-- Espresso `#211416` on dusty rose `#A97771`: **4.53:1** (WCAG AA for normal text)
+- Espresso `#211416` on dusty rose `#A97771`: **4.73:1** (WCAG AA for normal text)
 - Warm cream `#F4EBDD` on deep burgundy `#780D2D`: high contrast; use for dark-section text
 - Warm cream `#F4EBDD` on espresso `#321C1C`: high contrast; use for dark-section text
-- Espresso `#321C1C` on golden amber `#E79A19`: use for amber buttons and surfaces
+- Espresso `#321C1C` on golden amber `#E79A19`: **6.85:1**; use for amber buttons and surfaces
 
 Saturated olive, orange, and raspberry are primarily graphic accents or larger surfaces unless their foreground text pairing has been contrast-tested. This palette is centralized in `styles.css` using CSS custom properties and is the master reference for future brand assets. Non-website assets are not automatically modified or published.
